@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zeynep'in Sitesi</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 400px;
+      text-align: center;
+      padding: 20px;
+      background: #1c1c1c;
+      border-radius: 20px;
+      box-shadow: 0 0 25px rgba(255, 0, 85, 0.4);
+    }
+
+    img {
+      width: 100px;
+      border-radius: 50%;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 14px;
+      opacity: 0.8;
+      margin-bottom: 20px;
+    }
+
+    .links a {
+      display: block;
+      margin: 10px 0;
+      padding: 12px;
+      background: #ff0055;
+      color: white;
+      text-decoration: none;
+      border-radius: 12px;
+      transition: 0.3s;
+    }
+
+    .links a:hover {
+      background: #ff3377;
+      transform: scale(1.05);
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      border: none;
+      background: black;
+      color: white;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #333;
+    }
+
+    /* 📱 Mobil için ekstra ayar */
+    @media (max-width: 500px) {
+      .container {
+        padding: 15px;
+      }
+
+      h1 {
+        font-size: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <img src="https://via.placeholder.com/100" alt="profil">
+
+    <h1>Kapibara</h1>
+    <p>Karanlık vibe • küçük glitchler • kendi dünyam</p>
+
+
+    <button onclick="alert('davuklu corap')">
+      Tıkla
+    </button>
+  </div>
+
+</body>
+</html>
